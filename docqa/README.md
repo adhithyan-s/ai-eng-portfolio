@@ -23,7 +23,7 @@ make run       # API on http://localhost:8000
 
 In another terminal, `curl localhost:8000/health` returns `{"status":"ok"}`. API docs are at `/docs`.
 
-If port 5432 is already in use, set a different `POSTGRES_PORT` in `.env` before `make db-up`.
+The database listens on `localhost:5433`, not the usual 5432, so it can run next to another local Postgres. To change it, set `POSTGRES_PORT` in `.env` before `make db-up`.
 
 Run `make` to list every command. `make db-down` stops the database and keeps its data.
 
